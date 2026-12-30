@@ -4,3 +4,14 @@ root = "./src"
 coverage = true
 coverageSkipTestFiles = true
 coverageThreshold = { lines = 0.9, functions = 0.9 }
+
+[fmt]
+printWidth = 120
+tabWidth = 4
+trailingComma = "es5"
+ignorePatterns = [".github/", "examples/", "*.md"]
+
+[lint.rules]
+"@typescript-eslint/no-unused-vars" = "error"
+"@typescript-eslint/no-non-null-assertion" = "warn"
+prefer-const = "error"

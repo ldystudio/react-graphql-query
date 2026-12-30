@@ -41,6 +41,6 @@ export default defineGraphqlCodegenProject({
         }
     },
     format: {
-        command: ["bunx", "biome", "check", "--write"]
+        command: ["bun", "fmt", "--no-script"]
     }
 });

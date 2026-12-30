@@ -204,6 +204,8 @@ describe("类型工具", () => {
         expect(viewerTagsDefinition.parseKey).toBe("viewer");
         expect(viewerTagsDefinition.key).toEqual(["viewer"]);
         expect(dashboardDefinition.parseKey).toBe("");
+        expect(emptyVariablesMutationDefinition.parseKey).toBe("demo.submit");
+        expect(requiredVariablesMutationDefinition.parseKey).toBe("demo.submit");
         expect(typeAssertions).toBeDefined();
     });
 });

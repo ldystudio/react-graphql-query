@@ -324,7 +324,10 @@ describe("无限查询缓存", () => {
             query Products($category: String!) {
                 catalog {
                     products(category: $category) {
-                        nodes { id title }
+                        nodes {
+                            id
+                            title
+                        }
                         nextPage
                     }
                 }

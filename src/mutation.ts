@@ -95,8 +95,7 @@ export function graphMutationOptionsWithRuntime<
     };
 
     let wrapOnMutate:
-        | ((variables: GraphMutationVariables<TDefinition>) => Promise<TOnMutateResult> | TOnMutateResult)
-        | undefined;
+        ((variables: GraphMutationVariables<TDefinition>) => Promise<TOnMutateResult> | TOnMutateResult) | undefined;
     let wrapOnError:
         | ((
               error: Error,

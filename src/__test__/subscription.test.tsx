@@ -75,11 +75,25 @@ function send(operation: Operation, payload: unknown) {
 }
 
 const eventDefinition = defineGraphql<{ events: { id: number; text: string } }, { id: number }>()({
-    document: gql`subscription Events($id: Int!) { events(id: $id) { id text } }`,
+    document: gql`
+        subscription Events($id: Int!) {
+            events(id: $id) {
+                id
+                text
+            }
+        }
+    `,
 });
 
 const listDefinition = defineGraphql<{ events: Array<{ id: number; text: string }> }, { id: number }>()({
-    document: gql`query EventsList($id: Int!) { events(id: $id) { id text } }`,
+    document: gql`
+        query EventsList($id: Int!) {
+            events(id: $id) {
+                id
+                text
+            }
+        }
+    `,
 });
 
 afterEach(async () => {

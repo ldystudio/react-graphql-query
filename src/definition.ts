@@ -6,8 +6,7 @@ import { getGraphQueryKey } from "./key";
 
 export type GraphqlVariables = Variables;
 export type GraphqlDocument<TData = unknown, TVariables extends GraphqlVariables = GraphqlVariables> =
-    | RequestDocument
-    | TypedDocumentNode<TData, TVariables>;
+    RequestDocument | TypedDocumentNode<TData, TVariables>;
 
 interface GraphqlDocumentTypeDecoration<TResult, TVariables extends GraphqlVariables> {
     __apiType?: (variables: TVariables) => TResult;

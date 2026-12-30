@@ -87,7 +87,6 @@ type EmptyGraphMutationVariables<TVariables> = keyof TVariables extends never
       ? true
       : false;
 
-// biome-ignore lint/suspicious/noConfusingVoidType: For no reference, it is necessary
 type GraphMutationVariablesShape<TVariables> = EmptyGraphMutationVariables<TVariables> extends true ? void : TVariables;
 
 export type GraphMutationVariables<TDefinition extends AnyGraphqlDefinition> = GraphMutationVariablesShape<
